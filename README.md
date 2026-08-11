@@ -1,24 +1,18 @@
-# Luis G. Tech Group Web V1.3
+# Luis G. Tech Group
 
-Sitio web estático oficial de Luis G. Tech Group, laboratorio tecnológico en Madrid enfocado en microelectrónica, diagnóstico electrónico, reparación técnica, desarrollo web, automatización y presencia digital.
+**Luis G. Tech Group** es una marca y ecosistema tecnológico con base en Madrid, orientado a crear soluciones prácticas para personas, profesionales y negocios.
 
-## Archivos principales
+Trabaja en áreas como **microelectrónica, diagnóstico electrónico, reparación técnica, desarrollo web, automatización, soporte y presencia digital**, combinando experiencia técnica con herramientas digitales modernas.
 
-- `index.html`: página principal.
-- `servicios.html`: servicios tecnológicos.
-- `sobre-nosotros.html`: historia y contexto.
-- `contacto.html`: contacto y redes.
-- `llms.txt`: información resumida para agentes de IA.
-- `robots.txt`: reglas para buscadores.
-- `sitemap.xml`: mapa del sitio.
-- `.cpanel.yml`: despliegue automático desde cPanel Git Version Control.
+## Enfoque
 
-## Despliegue
+- Soluciones técnicas y digitales aplicadas a problemas reales.
+- Desarrollo web y automatización de procesos.
+- Soporte, diagnóstico y reparación tecnológica.
+- Proyectos propios y servicios dentro del ecosistema Luis G.
 
-Flujo recomendado:
+## Acceso
 
-1. Editar en GitHub.
-2. Commit changes.
-3. cPanel → Git™ Version Control → Manage.
-4. Update from Remote.
-5. Deploy HEAD Commit.
+**Web oficial:** https://luisgtechgroup.com/
+
+Luis G. Tech Group forma parte del ecosistema profesional de **Luis Guacache**.
