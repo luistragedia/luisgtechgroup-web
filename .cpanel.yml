@@ -5,6 +5,7 @@ deployment:
     - /bin/cp index.html $DEPLOYPATH
     - /bin/cp servicios.html $DEPLOYPATH
     - /bin/cp sobre-nosotros.html $DEPLOYPATH
+    - /bin/cp -R legal $DEPLOYPATH
     - /bin/cp legal.html $DEPLOYPATH
     - /bin/cp contacto.html $DEPLOYPATH
     - /bin/cp llms.txt $DEPLOYPATH

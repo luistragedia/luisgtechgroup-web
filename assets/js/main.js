@@ -1,13 +1,3 @@
-const visualStyles = document.createElement('link');
-visualStyles.rel = 'stylesheet';
-visualStyles.href = './assets/css/visual-v13.css?v=131';
-document.head.appendChild(visualStyles);
-
-const mobileStyles = document.createElement('link');
-mobileStyles.rel = 'stylesheet';
-mobileStyles.href = './assets/css/mobile-v12.css?v=122';
-document.head.appendChild(mobileStyles);
-
 const menuButton = document.querySelector('.menu-toggle');
 const navLinks = document.querySelector('.nav-links');
 
