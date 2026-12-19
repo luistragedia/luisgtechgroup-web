@@ -2,7 +2,7 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/lstocks3/luisgtechgroup.com/
-    - /bin/cp index.html $DEPLOYPATH
+    - /bin/cp -R assets $DEPLOYPATH
     - /bin/cp servicios.html $DEPLOYPATH
     - /bin/cp sobre-nosotros.html $DEPLOYPATH
     - /bin/cp -R legal $DEPLOYPATH
@@ -11,4 +11,4 @@ deployment:
     - /bin/cp llms.txt $DEPLOYPATH
     - /bin/cp robots.txt $DEPLOYPATH
     - /bin/cp sitemap.xml $DEPLOYPATH
-    - /bin/cp -R assets $DEPLOYPATH
+    - /bin/cp index.html $DEPLOYPATH

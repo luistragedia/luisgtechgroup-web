@@ -11,6 +11,7 @@ function start(){
  loaded=true;window[disabled]=false;
  window.dataLayer=window.dataLayer||[];
  function gtag(){window.dataLayer.push(arguments)}
+ window.gtag=gtag;
  gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
  gtag('js',new Date());
  gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:15552000,cookie_update:false,send_page_view:true});
@@ -26,13 +27,14 @@ function save(value){
  choice=value;box.hidden=true;
  if(preview){window.previewChoice=value;return}
  try{document.cookie=key+'='+value+'; Max-Age=15552000; Path=/; SameSite=Lax; Secure'}catch{if(value==='yes')return}
- if(value==='yes'){if(read()==='yes')start();return}
+ if(value==='yes'){if(read()==='yes')start();else window[disabled]=true;return}
  window[disabled]=true;
+ if(loaded&&window.gtag)window.gtag('consent','update',{analytics_storage:'denied'});
  let entries=[];try{entries=document.cookie.split('; ')}catch{}
  for(const entry of entries){
  const name=entry.split('=')[0];
  if(/^_ga(?:_|$)/.test(name))for(const suffix of ['', '; Domain=luisgtechgroup.com','; Domain='+location.hostname])
- document.cookie=name+'=; Max-Age=0; Path=/; Secure'+suffix;
+ try{document.cookie=name+'=; Max-Age=0; Path=/; Secure'+suffix}catch{}
  }
  if(loaded)location.reload();
 }
