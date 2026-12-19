@@ -4,12 +4,16 @@
 
 ## Sitio oficial
 
-- [Diseño 3D, electrónica y soluciones digitales](https://www.luisgtechgroup.com/)
+- [Diseño e impresión 3D en Madrid](https://www.luisgtechgroup.com/)
 - [Servicios y catálogo 3D](https://www.luisgtechgroup.com/servicios.html)
 - [Sobre nosotros](https://www.luisgtechgroup.com/sobre-nosotros.html)
 - [Contacto y presupuestos](https://www.luisgtechgroup.com/contacto.html)
 
 ## Servicios
+
+La especialidad principal es el diseño e impresión 3D de repuestos, prototipos y accesorios a medida.
+- [Guía para cotizar](https://www.luisgtechgroup.com/servicios.html#presupuesto)
+- [Preguntas sobre impresión 3D](https://www.luisgtechgroup.com/servicios.html#preguntas)
 
 - [Diseño e impresión 3D](https://www.luisgtechgroup.com/servicios.html#fabricacion)
 - [Microelectrónica](https://www.luisgtechgroup.com/servicios.html#microelectronica)
@@ -18,7 +22,7 @@
 - [Recuperación de datos](https://www.luisgtechgroup.com/servicios.html#recuperacion-datos)
 - [Electrónica automotriz](https://www.luisgtechgroup.com/servicios.html#automotriz)
 - [Desarrollo web y presencia digital](https://www.luisgtechgroup.com/servicios.html#desarrollo-web)
-- [Automatización y sistemas internos](https://www.luisgtechgroup.com/servicios.html#automatizacion)
+- [Automatización e IA](https://www.luisgtechgroup.com/servicios.html#automatizacion)
 - [Marketing digital](https://www.luisgtechgroup.com/servicios.html#marketing)
 
 ## Catálogo 3D en desarrollo
