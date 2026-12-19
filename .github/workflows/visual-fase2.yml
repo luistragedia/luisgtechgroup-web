@@ -1,0 +1,59 @@
+name: Comprobar diseño de fase 2
+on:
+  push:
+    branches: [qa/fase2-responsive]
+permissions:
+  contents: read
+jobs:
+  visual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Renderizar páginas estáticas de la rama sin publicar
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import subprocess as sp, base64, re, concurrent.futures
+          pages=['index.html','servicios.html','contacto.html','sobre-nosotros.html','legal.html','legal/privacidad.html','legal/cookies.html','legal/aviso-legal.html']
+          def render(w):
+            h=844 if w<800 else 900
+            files=[]
+            frames=''
+            for i,page in enumerate(pages):
+              src=Path(page).read_text().replace('<head>','<head><base href="'+('./' if '/' not in page else './legal/')+'">')
+              src=src.replace('</body>',"""<script>
+              document.querySelectorAll('img').forEach(el=>el.loading='eager');
+              addEventListener('load',()=>{
+                const errors=[...document.querySelectorAll('h1,h2,h3,p,a,button,strong,code,img')].filter(e=>{
+                  const b=e.getBoundingClientRect();
+                  return b.width && (b.x < -1 || b.right>document.documentElement.clientWidth+1 || e.clientWidth && e.scrollWidth>e.clientWidth+2 || e.tagName==='IMG'&&!e.naturalWidth)
+                }).map(e=>e.innerText.slice(0,40)||e.tagName);
+                parent.postMessage({page:location.pathname,width:innerWidth,overflow:document.documentElement.scrollWidth-document.documentElement.clientWidth,errors},'*')
+              })
+              </script></body>""")
+              f=Path(f'test{w}-{i}.html');f.write_text(src);files.append(f)
+              frames+=f'<iframe width="{w}" height="{h}" src="{f}"></iframe>'
+            board=Path(f'board{w}.html')
+            board.write_text('<script>onmessage=e=>document.body.append("REPORT"+JSON.stringify(e.data)+"END")</script>'+frames)
+            cmd=['google-chrome','--headless','--disable-gpu','--hide-scrollbars','--virtual-time-budget=3000',f'--window-size={w},{h}',f'--user-data-dir=/tmp/lgtg-{w}']
+            res=sp.check_output(cmd+['--dump-dom',board.resolve().as_uri()],stderr=sp.DEVNULL).decode()
+            reports=re.findall(r'REPORT({.*?})END',res)
+            for report in reports:print(report,flush=True)
+            if w in [390,1440]:
+              for i,anchor in [(0,''),(1,'catalogo'),(1,'presupuesto'),(0,'prefs')]:
+                f=files[i]
+                shot=f'{w}-{i}-{anchor}.png'
+                if anchor:
+                  f.write_text(f.read_text().replace('</body>',f"""<script>addEventListener('load',()=>{{document.querySelector('#consent').hidden=true;document.getElementById('{anchor}').scrollIntoView({{behavior:'instant'}})}})</script></body>"""))
+                sp.run(cmd+['--screenshot='+shot,f.resolve().as_uri()],stderr=sp.DEVNULL,check=True)
+            assert len(reports)==8
+          with concurrent.futures.ThreadPoolExecutor(2) as pool:list(pool.map(render,[390,1440,320,768,1024]))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vistas-fase2
+          path: '*.png'
+          retention-days: 1
