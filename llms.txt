@@ -4,26 +4,26 @@
 
 ## Sitio oficial
 
-- [Diseño 3D, electrónica y soluciones digitales](https://luisgtechgroup.com/)
-- [Servicios y catálogo 3D](https://luisgtechgroup.com/servicios.html)
-- [Sobre nosotros](https://luisgtechgroup.com/sobre-nosotros.html)
-- [Contacto y presupuestos](https://luisgtechgroup.com/contacto.html)
+- [Diseño 3D, electrónica y soluciones digitales](https://www.luisgtechgroup.com/)
+- [Servicios y catálogo 3D](https://www.luisgtechgroup.com/servicios.html)
+- [Sobre nosotros](https://www.luisgtechgroup.com/sobre-nosotros.html)
+- [Contacto y presupuestos](https://www.luisgtechgroup.com/contacto.html)
 
 ## Servicios
 
-- [Diseño e impresión 3D](https://luisgtechgroup.com/servicios.html#fabricacion)
-- [Microelectrónica](https://luisgtechgroup.com/servicios.html#microelectronica)
-- [Diagnóstico electrónico](https://luisgtechgroup.com/servicios.html#diagnostico-electronico)
-- [Reparación técnica](https://luisgtechgroup.com/servicios.html#reparacion-tecnica)
-- [Recuperación de datos](https://luisgtechgroup.com/servicios.html#recuperacion-datos)
-- [Electrónica automotriz](https://luisgtechgroup.com/servicios.html#automotriz)
-- [Desarrollo web y presencia digital](https://luisgtechgroup.com/servicios.html#desarrollo-web)
-- [Automatización y sistemas internos](https://luisgtechgroup.com/servicios.html#automatizacion)
-- [Marketing digital](https://luisgtechgroup.com/servicios.html#marketing)
+- [Diseño e impresión 3D](https://www.luisgtechgroup.com/servicios.html#fabricacion)
+- [Microelectrónica](https://www.luisgtechgroup.com/servicios.html#microelectronica)
+- [Diagnóstico electrónico](https://www.luisgtechgroup.com/servicios.html#diagnostico-electronico)
+- [Reparación técnica](https://www.luisgtechgroup.com/servicios.html#reparacion-tecnica)
+- [Recuperación de datos](https://www.luisgtechgroup.com/servicios.html#recuperacion-datos)
+- [Electrónica automotriz](https://www.luisgtechgroup.com/servicios.html#automotriz)
+- [Desarrollo web y presencia digital](https://www.luisgtechgroup.com/servicios.html#desarrollo-web)
+- [Automatización y sistemas internos](https://www.luisgtechgroup.com/servicios.html#automatizacion)
+- [Marketing digital](https://www.luisgtechgroup.com/servicios.html#marketing)
 
 ## Catálogo 3D en desarrollo
 
-- [Catálogo inicial](https://luisgtechgroup.com/servicios.html#catalogo): SmartConnect One, SportID Tag, GameDock One, GameDock Pro, BrandPack Key, CableKit Mini.
+- [Catálogo inicial](https://www.luisgtechgroup.com/servicios.html#catalogo): SmartConnect One, SportID Tag, GameDock One, GameDock Pro, BrandPack Key, CableKit Mini.
 - Solicitar disponibilidad y presupuesto. No se anuncian existencias ni precios cerrados.
 
 ## Contacto
