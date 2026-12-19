@@ -1,7 +1,7 @@
 name: Comprobar diseño de fase 2
 on:
   push:
-    branches: [qa/fase2-responsive]
+    branches: ['qa/fase2-responsive']
 permissions:
   contents: read
 jobs:
@@ -52,6 +52,10 @@ jobs:
             assert len(reports)==8
           with concurrent.futures.ThreadPoolExecutor(2) as pool:list(pool.map(render,[390,1440,320,768,1024]))
           PY
+          for shot in *.png; do
+            echo "Preview: $shot"
+            convert "$shot" -resize '820x900>' -quality 76 jpg:- | base64 -w 3000 | sed 's/^/IMAGE:/'
+          done
       - uses: actions/upload-artifact@v4
         with:
           name: vistas-fase2
