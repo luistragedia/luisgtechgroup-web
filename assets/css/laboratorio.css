@@ -17,7 +17,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #ffce76;outline-offset:4p
 @media(max-width:860px){.hero .brand-logo{width:160px!important}.hero .terminal-card code{font-size:13px!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .policies{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 24px;padding:24px 12px}
-.policies button,.policies a,#consent a,.legal a{color:#8edcff;text-decoration:underline;text-underline-offset:4px}
+#consent a,.legal a{color:#8edcff;text-decoration:underline;text-underline-offset:4px}
 .policies button{background:none;border:0;padding:0;cursor:pointer;font:inherit}
 #consent{position:fixed;bottom:16px;left:16px;width:min(470px,calc(100% - 32px));max-height:80vh;overflow:auto;z-index:9999;background:#101e32;color:white;border:1px solid #547690;border-radius:18px;padding:20px;box-shadow:0 12px 44px #0007;font-size:15px;line-height:1.45}
 #consent[hidden]{display:none}
@@ -35,7 +35,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #ffce76;outline-offset:4p
 .service-detail>div>ul{padding-left:20px}
 @media(max-width:600px){.policies{padding-bottom:86px}.service-detail .inquire{width:100%;justify-content:center}}
 
-.site-footer .policies a{color:#8edcff;text-decoration:underline}
+
 
 .skip{position:fixed;left:12px;top:-200px;z-index:11000;background:white;color:#101828;padding:12px}
 .skip:focus{top:12px}
@@ -52,3 +52,17 @@ body:has(#consent:not([hidden])) .whatsapp-float{display:none!important}
 @media(max-width:860px){.service-detail{display:grid!important;grid-template-columns:minmax(0,1fr)!important}}
 
 @media(max-width:860px){body .whatsapp-float{display:none!important}.site-footer .policies{padding-bottom:20px}.site-footer{padding-bottom:24px!important}body{padding-bottom:0!important}}
+
+#proyectos .lab-project{padding:24px;gap:24px;background:linear-gradient(120deg,#123b57,#10233b)!important;border-color:#3686ae!important}
+.lab-project strong{color:#7edaff;font-size:15px}
+.lab-project h3{margin:8px 0 0;font-size:clamp(23px,3vw,28px);line-height:1.16;letter-spacing:-.03em}
+.lab-project p{margin:0 0 14px;color:#d4e5f4}
+.lab-links{display:flex;flex-wrap:wrap;gap:4px 18px}
+.lab-links a{font-size:15px;font-weight:700;color:#82d8ff;text-decoration:none;padding:6px 0}
+.lab-links a:hover{color:white;text-decoration:underline}
+.site-footer .policies{margin-top:30px;border-top:1px solid var(--line);padding:24px 0 0;gap:12px}
+.site-footer .policies :is(a,button){display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 17px;border-radius:13px;border:1px solid #38536c;background:linear-gradient(135deg,#182e46,#112337);font:600 14px/1.35 Arial,sans-serif;color:#e5f3ff;text-decoration:none;text-align:center;cursor:pointer}
+.site-footer .policies svg{flex-shrink:0;color:#66ceff}
+.site-footer .policies :is(a,button):hover,.site-footer .policies :is(a,button):focus-visible{background:#1b405e;border-color:#67ceff;color:white}
+.site-footer .footer-bottom{text-align:center;margin-top:20px}
+@media(max-width:720px){.site-footer .policies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.site-footer .policies :is(a,button){padding:10px 6px;font-size:14px;gap:6px;flex-direction:column}.site-footer .policies #prefs{grid-column:1/-1;flex-direction:row}#proyectos .lab-project{padding:18px;gap:14px}.lab-links{flex-direction:column}}
