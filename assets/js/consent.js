@@ -26,9 +26,10 @@ function save(value){
  choice=value;box.hidden=true;
  if(preview){window.previewChoice=value;return}
  try{document.cookie=key+'='+value+'; Max-Age=15552000; Path=/; SameSite=Lax; Secure'}catch{if(value==='yes')return}
- if(value==='yes'){start();return}
+ if(value==='yes'){if(read()==='yes')start();return}
  window[disabled]=true;
- for(const entry of document.cookie.split('; ')){
+ let entries=[];try{entries=document.cookie.split('; ')}catch{}
+ for(const entry of entries){
  const name=entry.split('=')[0];
  if(/^_ga(?:_|$)/.test(name))for(const suffix of ['', '; Domain=luisgtechgroup.com','; Domain='+location.hostname])
  document.cookie=name+'=; Max-Age=0; Path=/; Secure'+suffix;
@@ -37,5 +38,9 @@ function save(value){
 }
 box.querySelectorAll('button[data-choice]').forEach(b=>b.onclick=()=>save(b.dataset.choice));
 box.querySelector('a').onclick=()=>{box.hidden=true};
+if(!preview){
+ window.addEventListener('pageshow',()=>{if(loaded&&read()!=='yes'){window[disabled]=true;location.reload()}});
+ document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&loaded&&read()!=='yes'){window[disabled]=true;location.reload()}});
+}
 if(choice==='yes')start();else if(choice!=='no'&&!document.querySelector('main.legal')&&!location.pathname.endsWith('/legal.html'))display();
 })();
