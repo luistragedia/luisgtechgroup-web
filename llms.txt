@@ -4,21 +4,25 @@
 
 ## Sitio oficial
 
-- [Diseño 3D, electrónica y soluciones digitales](https://www.luisgtechgroup.com/)
+- [Diseño e impresión 3D en Madrid](https://www.luisgtechgroup.com/)
 - [Servicios y catálogo 3D](https://www.luisgtechgroup.com/servicios.html)
 - [Sobre nosotros](https://www.luisgtechgroup.com/sobre-nosotros.html)
 - [Contacto y presupuestos](https://www.luisgtechgroup.com/contacto.html)
 
 ## Servicios
 
+Diseño e impresión 3D de repuestos, prototipos y series cortas para empresas y talleres. Diagnóstico de móviles y mandos para tiendas.
+- [Guía para cotizar](https://www.luisgtechgroup.com/servicios.html#presupuesto)
+- [Preguntas sobre impresión 3D](https://www.luisgtechgroup.com/servicios.html#preguntas)
+
 - [Diseño e impresión 3D](https://www.luisgtechgroup.com/servicios.html#fabricacion)
 - [Microelectrónica](https://www.luisgtechgroup.com/servicios.html#microelectronica)
 - [Diagnóstico electrónico](https://www.luisgtechgroup.com/servicios.html#diagnostico-electronico)
 - [Reparación técnica](https://www.luisgtechgroup.com/servicios.html#reparacion-tecnica)
 - [Recuperación de datos](https://www.luisgtechgroup.com/servicios.html#recuperacion-datos)
-- [Electrónica automotriz](https://www.luisgtechgroup.com/servicios.html#automotriz)
+- [Sistemas e infraestructura](https://www.luisgtechgroup.com/servicios.html#sistemas)
 - [Desarrollo web y presencia digital](https://www.luisgtechgroup.com/servicios.html#desarrollo-web)
-- [Automatización y sistemas internos](https://www.luisgtechgroup.com/servicios.html#automatizacion)
+- [Automatización e IA](https://www.luisgtechgroup.com/servicios.html#automatizacion)
 - [Marketing digital](https://www.luisgtechgroup.com/servicios.html#marketing)
 
 ## Catálogo 3D en desarrollo
