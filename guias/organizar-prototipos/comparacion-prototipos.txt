@@ -1,0 +1,32 @@
+﻿FICHA DE COMPARACIÓN DE PROTOTIPOS
+Luis G. Tech Group · Recurso gratuito
+https://www.luisgtechgroup.com/guias/organizar-prototipos/
+
+Proyecto y fecha:
+Objeto real que se usará en ambas pruebas:
+Qué debe ocurrir para aprobar el ajuste:
+Segundo requisito para desempatar:
+Única variable que cambiará:
+Material, orientación, impresora y perfil comunes:
+
+MUESTRA A
+Archivo y versión:
+Medida de diseño (mm):
+Medida impresa (mm) y punto de medición:
+Resultado al montar, mover y desmontar:
+Punto de roce o movimiento excesivo:
+Foto:
+
+MUESTRA B
+Archivo y versión:
+Medida de diseño (mm):
+Medida impresa (mm) y punto de medición:
+Resultado al montar, mover y desmontar:
+Punto de roce o movimiento excesivo:
+Foto:
+
+DECISIÓN
+[ ] A   [ ] B   [ ] Repetir la prueba
+Motivo:
+Prueba con el conjunto montado:
+Próximo cambio si hace falta:

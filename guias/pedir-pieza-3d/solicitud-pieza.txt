@@ -1,0 +1,26 @@
+﻿FICHA PARA SOLICITAR UNA PIEZA 3D
+Luis G. Tech Group · Recurso gratuito
+https://www.luisgtechgroup.com/guias/pedir-pieza-3d/
+
+Pieza, equipo y modelo:
+Función y movimiento que debe permitir:
+Cantidad inicial y cantidad final:
+Entorno de uso (interior, exterior, sol, humedad, calor):
+Pieza original disponible (entera, rota o ausente):
+
+MEDIDAS EN MILÍMETROS · indicar si están medidas, estimadas o pendientes
+A. Ancho de la abertura y puntos de referencia:
+B. Largo de la abertura y puntos de referencia:
+C. Profundidad disponible:
+D. Pestañas, agujeros, distancia entre centros u otras uniones:
+Espacio libre para abrir, cerrar o pasar un cable:
+
+FOTOS
+[ ] Conjunto completo
+[ ] Abertura de frente y perfil
+[ ] Detalle de la unión, rotura o pieza equivalente
+[ ] Foto o croquis con letras A-D
+
+Prueba que debe superar la muestra:
+Fecha deseada:
+Presupuesto por separado para diseño, muestra y serie:

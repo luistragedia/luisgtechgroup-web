@@ -1,0 +1,28 @@
+﻿REGISTRO DE FALLAS INTERMITENTES
+Luis G. Tech Group · Recurso gratuito
+https://www.luisgtechgroup.com/guias/documentar-falla/
+
+Equipo y modelo:
+Descripción breve del síntoma:
+Desde cuándo ocurre y con qué frecuencia:
+Cambios recientes:
+Equipos, cables y puertos utilizados:
+Configuración relevante (resolución, frecuencia, entradas):
+
+COPIAR ESTE BLOQUE PARA CADA PERIODO
+Fecha, hora de inicio y fin:
+Qué estaba haciendo:
+Único cambio frente al periodo anterior:
+Número de fallas, incluso si fue cero:
+Hora y duración de cada falla:
+Qué dejó de funcionar y qué siguió funcionando:
+Indicadores, menú visible o mensaje exacto:
+Cómo se recuperó el equipo:
+Foto o video sin información privada:
+
+RESUMEN PARA SOPORTE
+Condiciones en las que se repite:
+Tiempo observado sin fallas en otras condiciones:
+Qué queda por comprobar:
+Pregunta para soporte:
+[ ] Revisé que no haya contraseñas ni datos privados en los adjuntos.
