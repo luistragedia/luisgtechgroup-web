@@ -10,5 +10,6 @@ deployment:
     - /bin/cp contacto.html $DEPLOYPATH
     - /bin/cp llms.txt $DEPLOYPATH
     - /bin/cp robots.txt $DEPLOYPATH
+    - /bin/cp -R guias $DEPLOYPATH
     - /bin/cp sitemap.xml $DEPLOYPATH
     - /bin/cp index.html $DEPLOYPATH
